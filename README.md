@@ -46,6 +46,27 @@
 
 <br />
 
+## Pinned work — Mi'ad
+
+**One booking platform, three live surfaces.** Appointment booking for multiple businesses — law offices, clinics, salons, tutors and more — live in **Arabic and English**. Try every surface with the test accounts below.
+
+| Surface | Live domain — try it | Demo login | Password |
+|---|---|---|---|
+| 🌐 **Public Website**<br>*Next.js 16 · business pages & downloadable PDF tours · AR + EN* | [commitserve.com](https://commitserve.com) · [example business page](https://commitserve.com/ar/for/law-office) | No login — browse freely | — |
+| 📅 **Business Dashboard**<br>*Owner · daily schedule · week calendar · approvals · customer cards · waiting list · reports* | [commitserve.com/owner](https://commitserve.com/owner) | Owner · `01117507344` | `Miaad@12345` |
+| 👥 **Business Dashboard — Staff**<br>*Regular user with no settings access · what each staff member sees is controlled by team permissions the owner manages* | [commitserve.com/owner](https://commitserve.com/owner) | Staff · `01118099383` | `Miaad@12345` |
+| 🛡️ **Admin Dashboard**<br>*Businesses & subscription plans · platform back office* | [commitserve.com/admin](https://commitserve.com/admin) | Admin · `01117507344` | `Miaad@12345` |
+
+**What to try:**
+
+- **Public website** — browse the [home page](https://commitserve.com) and a few [business pages](https://commitserve.com/ar/for/law-office), then download a **PDF tour** from one of them.
+- **Business dashboard** — check the **Today** screen and the **week calendar**, approve a pending request or suggest another time, open a **customer card**, add someone to the **waiting list**, review the **reports**, and switch the dashboard between **Arabic and English**.
+- **Admin dashboard** — look through the **businesses** and check the **subscription plans**.
+
+*Source code is maintained privately; the deployed platforms above are publicly accessible.*
+
+<br />
+
 ## What I do
 
 I build the backend behind the product — and I own it in production, not just in the repo. Marketplaces, SaaS platforms, fleet operations and EdTech systems used by real customers every day.
@@ -61,7 +82,7 @@ What I care about when I build:
 
 ## Live platforms
 
-🛒 [Storefront](https://cart-join.mahmoud-khairy.com) · ⚙️ [API](https://app-cart-join.mahmoud-khairy.com) · 🛡️ [Admin](https://admin-cart-join.mahmoud-khairy.com) · 🏢 [Tenant](https://tenant-cart-join.mahmoud-khairy.com) · 🚚 [Vendor](https://vendor-cart-join.mahmoud-khairy.com) · 🌐 [Platform](https://platform-cart-join.mahmoud-khairy.com/en) · 📚 [Docs](https://docs-cart-join.mahmoud-khairy.com/docs)
+🛒 [Storefront](https://cart-join.mahmoud-khairy.com) · ⚙️ [API](https://app-cart-join.mahmoud-khairy.com) · 🛡️ [Admin](https://admin-cart-join.mahmoud-khairy.com) · 🏢 [Tenant](https://tenant-cart-join.mahmoud-khairy.com) · 🚚 [Vendor](https://vendor-cart-join.mahmoud-khairy.com) · 🌐 [Platform](https://platform-cart-join.mahmoud-khairy.com/en) · 📚 [Docs](https://docs-cart-join.mahmoud-khairy.com/docs) · 📅 [Mi'ad](https://commitserve.com) · 📋 [Mi'ad Owner](https://commitserve.com/owner) · 🛡️ [Mi'ad Admin](https://commitserve.com/admin)
 
 <br />
 
