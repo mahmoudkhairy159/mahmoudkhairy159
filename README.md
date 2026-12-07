@@ -22,7 +22,7 @@
 
 | | | | |
 | :---: | :---: | :---: | :---: |
-| **6+ years**<br>shipping production platforms | **25+**<br>domain modules in one monolith | **5 surfaces**<br>one platform: API + 4 apps | **10+**<br>platforms in production |
+| **5+ years**<br>shipping production platforms | **25+**<br>domain modules in one monolith | **5 surfaces**<br>one platform: API + 4 apps | **10+**<br>platforms in production |
 
 <br />
 
@@ -76,6 +76,7 @@ What I care about when I build:
 - **Architecture that scales with the team** — modular Laravel monoliths with clean domain boundaries, so adding a feature never means untangling a codebase
 - **Multitenancy done safely** — one database, hard tenant isolation; a tenant can never see another tenant's data
 - **Performance as a feature** — recent work cut API response times by **30%**; fast endpoints are part of the product
+- **Products, not just projects** — designed, built and deployed **two production SaaS platforms solo** (CartJoin, Mi'ad) on my own infrastructure, using AI-assisted development
 - **Quality you can measure** — PHPUnit coverage standards and code reviews that made releases boring (the good kind of boring)
 
 <br />
@@ -104,12 +105,12 @@ What I care about when I build:
 
 | | |
 |---|---|
-| **Backend** | <img src="https://skillicons.dev/icons?i=php,laravel,laravel&no-bg" height="18" alt=""> &nbsp; PHP 8.2–8.4 · Laravel 10–12 · REST APIs · NestJS |
+| **Backend** | <img src="https://skillicons.dev/icons?i=php,laravel&no-bg" height="18" alt=""> &nbsp; PHP 8.2–8.4 · Laravel 10–12 · REST APIs · Modular Monolith · Octane/Swoole · Queues & Jobs · RBAC |
 | **Data** | <img src="https://skillicons.dev/icons?i=mysql,redis,mongo&no-bg" height="18" alt=""> &nbsp; MySQL · Redis · Oracle DB |
 | **Frontend** | <img src="https://skillicons.dev/icons?i=angular,ts,react,vue&no-bg" height="18" alt=""> &nbsp; Angular 22 · TypeScript · React/Next.js · Vue |
 | **Cloud & Ops** | <img src="https://skillicons.dev/icons?i=docker,k8s,gitlab,aws&no-bg" height="18" alt=""> &nbsp; Docker · Kubernetes · GitLab CI/CD · AWS S3 |
-| **Payments & Integrations** | Stripe · Firebase FCM · JWT · Skolon SSO |
-| **Quality** | PHPUnit · code review culture · clean architecture · performance profiling |
+| **Payments & Integrations** | Stripe · Payment Gateways · Firebase FCM · JWT · SSO (Skolon) |
+| **Quality** | PHPUnit · code review culture · clean architecture · performance profiling · AI-assisted development |
 
 <br />
 
@@ -127,7 +128,7 @@ What I care about when I build:
 
 🎓 **B.Sc. Computer Science** (minor: Information Systems) — Cairo University, 2016–2020 · graduation project graded **A+**
 
-📜 Laravel Advanced Development · AWS Cloud Practitioner *(in progress)* · Military service completed · English (professional), Arabic (native)
+📜 Laravel Advanced Development · AWS Certified Cloud Practitioner · Military service completed · English (professional), Arabic (native)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mahmoudkhairy159/mahmoudkhairy159/output/github-contribution-grid-snake-dark.svg" />
