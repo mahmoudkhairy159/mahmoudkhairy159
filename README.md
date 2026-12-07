@@ -15,6 +15,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahmoud-khairy-753b841b4/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mahmoudkhairy159@gmail.com)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/201117507344)
+[![Download CV](https://img.shields.io/badge/Download_CV-PDF-1F6FEB?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://raw.githubusercontent.com/mahmoudkhairy159/mahmoudkhairy159/master/Mahmoud_Khairy_Senior_Backend_Developer.pdf)
 
 </div>
 
@@ -141,6 +142,8 @@ What I care about when I build:
 ## Let's work together
 
 Open to **senior backend, Laravel architecture and API platform roles**, and available for **performance consulting and technical reviews**. Based in Cairo (EET, UTC+3), working remote-first across Egypt, the Gulf and internationally.
+
+📄 **[Download my CV (PDF)](https://raw.githubusercontent.com/mahmoudkhairy159/mahmoudkhairy159/master/Mahmoud_Khairy_Senior_Backend_Developer.pdf)**
 
 <div align="center">
 
