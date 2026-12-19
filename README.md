@@ -1,6 +1,6 @@
 ![Mahmoud Khairy, Senior Full-Stack Developer](assets/mahmoud-khairy.png)
 
-[**Download my CV**](https://raw.githubusercontent.com/mahmoudkhairy159/mahmoudkhairy159/master/Mahmoud_Khairy_Senior_Full_Stack_Developer_Public.pdf) · [LinkedIn](https://www.linkedin.com/in/mahmoud-khairy-753b841b4/) · [Explore CartJoin](https://platform-cart-join.mahmoud-khairy.com/en) · [Try Mi’ad](https://commitserve.com/en)
+[**Download my CV**](https://raw.githubusercontent.com/mahmoudkhairy159/mahmoudkhairy159/master/Mahmoud_Khairy_Senior_Full_Stack_Developer_Public.pdf) · [LinkedIn](https://www.linkedin.com/in/mahmoud-khairy-753b841b4/) · [**Product tour**](https://github.com/mahmoudkhairy159/mahmoudkhairy159/blob/master/PRODUCT-TOUR.md) · [Explore CartJoin](https://platform-cart-join.mahmoud-khairy.com/en) · [Try Mi’ad](https://commitserve.com/en)
 
 I build web applications in English and Arabic with **Laravel, Angular, React, Next.js and TypeScript**. I lead backend development at MENT’ECH, where I design APIs for mobile applications, review code and mentor developers. My independent work covers the full path from data modeling and interface design through testing and deployment.
 
@@ -10,7 +10,7 @@ Based in **Giza, Egypt**. Open to **Senior Full-Stack Developer** roles in Egypt
 
 ### CartJoin · One checkout across multiple vendors
 
-A shopper pays once, while each vendor needs a separate order. I built the Angular storefront and dashboards, the Laravel API and the bilingual guides. The most important question was what happens when part of a checkout fails.
+A shopper pays once, while each vendor needs a separate order. I built the Angular storefront and dashboards, the Laravel API and the bilingual guides. I designed the checkout around recovery from stock changes and lost responses.
 
 | What happens | How I handled it | Explore the code |
 | --- | --- | --- |
@@ -18,7 +18,7 @@ A shopper pays once, while each vendor needs a separate order. I built the Angul
 | Stock runs out at the second vendor | The API rolls back the invoice and vendor orders together. Payment starts after the transaction commits. | [Rollback and retry tests](https://github.com/mahmoudkhairy159/CartJoin-Backend/blob/master/Modules/Invoice/Tests/Feature/CheckoutAtomicityTest.php) |
 | A vendor switches stores as a report loads | The dashboard cancels in-flight requests so late responses cannot replace the new store’s report. | [Workspace regression tests](https://github.com/mahmoudkhairy159/CartJoin-Vendor-Dashboard-Frontend/blob/master/src/app/features/reports/pages/report-view/report-workspace-snapshot-read-cancellation.spec.ts) |
 
-[Laravel API](https://github.com/mahmoudkhairy159/CartJoin-Backend) · [Storefront](https://github.com/mahmoudkhairy159/CartJoin-Storefront-Frontend) · [Merchant onboarding](https://github.com/mahmoudkhairy159/CartJoin-Platform-Frontend) · [Admin](https://github.com/mahmoudkhairy159/CartJoin-Admin-Dashboard-Frontend) · [Tenant](https://github.com/mahmoudkhairy159/CartJoin-Tenant-Dashboard-Frontend) · [Vendor](https://github.com/mahmoudkhairy159/CartJoin-Vendor-Dashboard-Frontend) · [Product guides](https://github.com/mahmoudkhairy159/CartJoin-Client-Docs)
+[Laravel API](https://github.com/mahmoudkhairy159/CartJoin-Backend) · [Storefront](https://github.com/mahmoudkhairy159/CartJoin-Storefront-Frontend) · [Merchant onboarding](https://github.com/mahmoudkhairy159/CartJoin-Platform-Frontend) · [Admin](https://github.com/mahmoudkhairy159/CartJoin-Admin-Dashboard-Frontend) · [Tenant](https://github.com/mahmoudkhairy159/CartJoin-Tenant-Dashboard-Frontend) · [Vendor](https://github.com/mahmoudkhairy159/CartJoin-Vendor-Dashboard-Frontend) · [Product guides](https://github.com/mahmoudkhairy159/CartJoin-Client-Docs) · [MySQL lock check](https://github.com/mahmoudkhairy159/CartJoin-Backend/tree/master/tests/Integration/checkout-lock)
 
 ### Mi’ad · Appointment scheduling across time zones
 
