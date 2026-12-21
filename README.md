@@ -26,6 +26,10 @@ I built a React and Next.js calendar that displays availability in each business
 
 [Compare the English and Arabic screens](https://github.com/mahmoudkhairy159/Miad-Case-Study#the-same-booking-in-two-languages) · [Inspect the database constraint](https://github.com/mahmoudkhairy159/Miad-Case-Study/blob/main/example.sql) · [Run the example](https://github.com/mahmoudkhairy159/Miad-Case-Study#run-the-example)
 
+### [Laravel Tasks](https://github.com/mahmoudkhairy159/laravel-tasks) · Four Laravel applications
+
+I built a [task management API](https://github.com/mahmoudkhairy159/laravel-tasks/tree/main/task-management-api) with separate roles for users and administrators and an [e-commerce API](https://github.com/mahmoudkhairy159/laravel-tasks/tree/main/daftra-ecommerce) that checks stock before checkout. The [real-time dashboard](https://github.com/mahmoudkhairy159/laravel-tasks/tree/main/realtime-dashboard) uses WebSockets to notify administrators when someone registers. The [personal to-do app](https://github.com/mahmoudkhairy159/laravel-tasks/tree/main/todo-app) uses Laravel’s scheduler to send email reminders.
+
 ## Professional projects
 
 | Product | My contribution |
