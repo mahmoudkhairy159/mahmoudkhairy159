@@ -35,13 +35,13 @@
 
 | Surface | Live domain — try it | Demo email | Password |
 |---|---|---|---|
-| 🛠️ **Platform API**<br>*Laravel 12 · 50 modules · the core* | [app-cart-join.mahmoud-khairy.com](https://app-cart-join.mahmoud-khairy.com) · [repo](https://github.com/mahmoudkhairy159/CartJoin-Backend) | Admin · `demo.admin@cartjoin.test` | `Cartjoin@12345` |
-| 🏪 **Storefront**<br>*Angular 22 · customer shopping* | [cart-join.mahmoud-khairy.com](https://cart-join.mahmoud-khairy.com) · [repo](https://github.com/mahmoudkhairy159/CartJoin-Storefront-Frontend) | Customer · `demo.user@cartjoin.test` | `Cartjoin@12345` |
-| 🛡️ **Admin Dashboard**<br>*Angular 22 · platform back office* | [admin-cart-join.mahmoud-khairy.com](https://admin-cart-join.mahmoud-khairy.com) · [repo](https://github.com/mahmoudkhairy159/CartJoin-Admin-Dashboard-Frontend) | Admin · `demo.admin@cartjoin.test` | `Cartjoin@12345` |
-| 🏢 **Tenant Dashboard**<br>*Angular 22 · store operator* | [tenant-cart-join.mahmoud-khairy.com](https://tenant-cart-join.mahmoud-khairy.com) · [repo](https://github.com/mahmoudkhairy159/CartJoin-Tenant-Dashboard-Frontend) | Tenant · `demo.tenant@cartjoin.test` | `Cartjoin@12345` |
-| 🚚 **Vendor Portal**<br>*Angular 22 · vendor workspace* | [vendor-cart-join.mahmoud-khairy.com](https://vendor-cart-join.mahmoud-khairy.com) · [repo](https://github.com/mahmoudkhairy159/CartJoin-Vendor-Dashboard-Frontend) | Vendor · `demo.vendor@cartjoin.test` | `Cartjoin@12345` |
-| 📚 **Client Docs**<br>*English + Arabic guides · 44 capability guides per language* | [docs-cart-join.mahmoud-khairy.com/docs](https://docs-cart-join.mahmoud-khairy.com/docs) · [repo](https://github.com/mahmoudkhairy159/CartJoin-Client-Docs) | — | — |
-| 🌐 **Platform Site**<br>*Services, packages & merchant onboarding · EN + AR* | [platform-cart-join.mahmoud-khairy.com/en](https://platform-cart-join.mahmoud-khairy.com/en) · [repo](https://github.com/mahmoudkhairy159/CartJoin-Platform-Frontend) | — | — |
+| 🛠️ **Platform API**<br>*Laravel 12 · 50 modules · the core* | [app.cartjoin.com](https://app.cartjoin.com) · [repo](https://github.com/mahmoudkhairy159/CartJoin-Backend) | Admin · `demo.admin@cartjoin.test` | `Cartjoin@12345` |
+| 🏪 **Storefront**<br>*Angular 22 · customer shopping* | [cartjoin.com](https://cartjoin.com) · [repo](https://github.com/mahmoudkhairy159/CartJoin-Storefront-Frontend) | Customer · `demo.user@cartjoin.test` | `Cartjoin@12345` |
+| 🛡️ **Admin Dashboard**<br>*Angular 22 · platform back office* | [admin.cartjoin.com](https://admin.cartjoin.com) · [repo](https://github.com/mahmoudkhairy159/CartJoin-Admin-Dashboard-Frontend) | Admin · `demo.admin@cartjoin.test` | `Cartjoin@12345` |
+| 🏢 **Tenant Dashboard**<br>*Angular 22 · store operator* | [tenant.cartjoin.com](https://tenant.cartjoin.com) · [repo](https://github.com/mahmoudkhairy159/CartJoin-Tenant-Dashboard-Frontend) | Tenant · `demo.tenant@cartjoin.test` | `Cartjoin@12345` |
+| 🚚 **Vendor Portal**<br>*Angular 22 · vendor workspace* | [vendor.cartjoin.com](https://vendor.cartjoin.com) · [repo](https://github.com/mahmoudkhairy159/CartJoin-Vendor-Dashboard-Frontend) | Vendor · `demo.vendor@cartjoin.test` | `Cartjoin@12345` |
+| 📚 **Client Docs**<br>*English + Arabic guides · 44 capability guides per language* | [docs.cartjoin.com/docs](https://docs.cartjoin.com/docs) · [repo](https://github.com/mahmoudkhairy159/CartJoin-Client-Docs) | — | — |
+| 🌐 **Platform Site**<br>*Services, packages & merchant onboarding · EN + AR* | [platform.cartjoin.com/en](https://platform.cartjoin.com/en) · [repo](https://github.com/mahmoudkhairy159/CartJoin-Platform-Frontend) | — | — |
 
 *Source code is open on GitHub — all six CartJoin repos are public. The deployed platforms above are live, with the demo credentials shown.*
 
@@ -84,7 +84,7 @@ What I care about when I build:
 
 ## Live platforms
 
-🛒 [Storefront](https://cart-join.mahmoud-khairy.com) · ⚙️ [API](https://app-cart-join.mahmoud-khairy.com) · 🛡️ [Admin](https://admin-cart-join.mahmoud-khairy.com) · 🏢 [Tenant](https://tenant-cart-join.mahmoud-khairy.com) · 🚚 [Vendor](https://vendor-cart-join.mahmoud-khairy.com) · 🌐 [Platform](https://platform-cart-join.mahmoud-khairy.com/en) · 📚 [Docs](https://docs-cart-join.mahmoud-khairy.com/docs) · 📅 [Mi'ad](https://commitserve.com) · 📋 [Mi'ad Owner](https://commitserve.com/owner) · 🛡️ [Mi'ad Admin](https://commitserve.com/admin)
+🛒 [Storefront](https://cartjoin.com) · ⚙️ [API](https://app.cartjoin.com) · 🛡️ [Admin](https://admin.cartjoin.com) · 🏢 [Tenant](https://tenant.cartjoin.com) · 🚚 [Vendor](https://vendor.cartjoin.com) · 🌐 [Platform](https://platform.cartjoin.com/en) · 📚 [Docs](https://docs.cartjoin.com/docs) · 📅 [Mi'ad](https://commitserve.com) · 📋 [Mi'ad Owner](https://commitserve.com/owner) · 🛡️ [Mi'ad Admin](https://commitserve.com/admin)
 
 <br />
 
