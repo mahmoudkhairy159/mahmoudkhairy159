@@ -26,21 +26,6 @@ I built a React and Next.js calendar that displays availability in each business
 
 [Compare the English and Arabic screens](https://github.com/mahmoudkhairy159/Miad-Case-Study#the-same-booking-in-two-languages) · [Inspect the database constraint](https://github.com/mahmoudkhairy159/Miad-Case-Study/blob/main/example.sql) · [Run the example](https://github.com/mahmoudkhairy159/Miad-Case-Study#run-the-example)
 
-### Laravel starters and e-commerce APIs
-
-| Project | What to explore |
-| --- | --- |
-| [Modular API starter](https://github.com/mahmoudkhairy159/laravel-modular-api-starter) | Trace a localized FAQ request through Laravel 12 modules and explore separate JWT authentication for users and admins. |
-| [Admin dashboard starter](https://github.com/mahmoudkhairy159/laravel-admin-dashboard-starter) | Manage accounts and multilingual settings in Blade, then read the settings through a versioned JSON API. |
-| [Modular e-commerce API](https://github.com/mahmoudkhairy159/laravel-modular-ecommerce-api) | Follow an item from the catalog into the cart and through order creation across ten modules. |
-| [Multivendor marketplace API](https://github.com/mahmoudkhairy159/laravel-multivendor-marketplace-api) | Compare customer, vendor and admin routes for product variants, stock, shipping and payments. |
-
-### [Laravel Tasks](https://github.com/mahmoudkhairy159/laravel-tasks) · Four Laravel applications and a native PHP explorer
-
-I built a [task management API](https://github.com/mahmoudkhairy159/laravel-tasks/tree/main/task-management-api) with separate roles for users and administrators and an [e-commerce API](https://github.com/mahmoudkhairy159/laravel-tasks/tree/main/daftra-ecommerce) that checks stock before checkout. The [real-time dashboard](https://github.com/mahmoudkhairy159/laravel-tasks/tree/main/realtime-dashboard) uses WebSockets to notify administrators when someone registers. The [personal to-do app](https://github.com/mahmoudkhairy159/laravel-tasks/tree/main/todo-app) uses Laravel’s scheduler to send email reminders.
-
-I also built a [GitHub repository explorer](https://github.com/mahmoudkhairy159/laravel-tasks/tree/main/native-php-github-explorer) in plain PHP and JavaScript. It filters public repositories by language, creation date and star count without reloading the page.
-
 ## Professional projects
 
 | Product | My contribution |
