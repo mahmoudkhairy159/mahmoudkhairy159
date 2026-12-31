@@ -1,6 +1,6 @@
 ![Mahmoud Khairy, Senior Full-Stack Developer](assets/mahmoud-khairy.png)
 
-[**Download my CV**](https://raw.githubusercontent.com/mahmoudkhairy159/mahmoudkhairy159/master/Mahmoud_Khairy_Senior_Full_Stack_Developer_Public.pdf) · [LinkedIn](https://www.linkedin.com/in/mahmoud-khairy-753b841b4/) · [**Product tour**](https://github.com/mahmoudkhairy159/mahmoudkhairy159/blob/master/PRODUCT-TOUR.md) · [CartJoin](https://cartjoin.com) · [Merchant platform](https://platform.cartjoin.com/) · [Try Mi’ad](https://miaadna.com/en) · [Explore StackRecall](https://commitserve.com/stackrecall/)
+[**Download my CV**](https://raw.githubusercontent.com/mahmoudkhairy159/mahmoudkhairy159/master/Mahmoud_Khairy_Senior_Full_Stack_Developer_Public.pdf) · [LinkedIn](https://www.linkedin.com/in/mahmoud-khairy-753b841b4/) · [**Product tour**](https://github.com/mahmoudkhairy159/mahmoudkhairy159/blob/master/PRODUCT-TOUR.md) · [CartJoin](https://cartjoin.com) · [Merchant platform](https://platform.cartjoin.com/) · [Try Mi’ad](https://miaadna.com/en) · [Explore StackRecall](https://commitserve.com/)
 
 I build web applications in English and Arabic with **Laravel, Angular, React, Next.js and TypeScript**. I lead backend development at MENT’ECH, where I design APIs for mobile applications, review code and mentor developers. My independent work covers the full path from data modeling and interface design through testing and deployment.
 
