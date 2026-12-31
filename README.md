@@ -1,6 +1,6 @@
 ![Mahmoud Khairy, Senior Full-Stack Developer](assets/mahmoud-khairy.png)
 
-[**Download my CV**](https://raw.githubusercontent.com/mahmoudkhairy159/mahmoudkhairy159/master/Mahmoud_Khairy_Senior_Full_Stack_Developer_Public.pdf) · [LinkedIn](https://www.linkedin.com/in/mahmoud-khairy-753b841b4/) · [**Product tour**](https://github.com/mahmoudkhairy159/mahmoudkhairy159/blob/master/PRODUCT-TOUR.md) · [CartJoin](https://cartjoin.com) · [Merchant platform](https://platform.cartjoin.com/) · [Try Mi’ad](https://miaadna.com/en) · [Explore StackRecall](https://commitserve.com/)
+[**Download my CV**](https://raw.githubusercontent.com/mahmoudkhairy159/mahmoudkhairy159/master/Mahmoud_Khairy_Senior_Full_Stack_Developer_Public.pdf) · [LinkedIn](https://www.linkedin.com/in/mahmoud-khairy-753b841b4/) · [**Product tour**](https://github.com/mahmoudkhairy159/mahmoudkhairy159/blob/master/PRODUCT-TOUR.md) · [CartJoin](https://cartjoin.com) · [Merchant platform](https://platform.cartjoin.com/) · [Try Miaadna](https://miaadna.com/en) · [Explore StackRecall](https://commitserve.com/)
 
 I build web applications in English and Arabic with **Laravel, Angular, React, Next.js and TypeScript**. I lead backend development at MENT’ECH, where I design APIs for mobile applications, review code and mentor developers. My independent work covers the full path from data modeling and interface design through testing and deployment.
 
@@ -39,11 +39,11 @@ A shopper pays once, while each vendor needs a separate order. I built the Angul
 
 [Laravel API](https://github.com/mahmoudkhairy159/CartJoin-Backend) · [Storefront](https://github.com/mahmoudkhairy159/CartJoin-Storefront-Frontend) · [Merchant onboarding](https://github.com/mahmoudkhairy159/CartJoin-Platform-Frontend) · [Admin](https://github.com/mahmoudkhairy159/CartJoin-Admin-Dashboard-Frontend) · [Tenant](https://github.com/mahmoudkhairy159/CartJoin-Tenant-Dashboard-Frontend) · [Vendor](https://github.com/mahmoudkhairy159/CartJoin-Vendor-Dashboard-Frontend) · [Product guides](https://github.com/mahmoudkhairy159/CartJoin-Client-Docs) · [MySQL lock check](https://github.com/mahmoudkhairy159/CartJoin-Backend/tree/master/tests/Integration/checkout-lock)
 
-### Mi’ad · Appointment scheduling across time zones
+### [Miaadna](https://miaadna.com/en) · Appointment scheduling across time zones
 
-I built a React and Next.js calendar that displays availability in each business’s local time. A Laravel API handles reservations, and PostgreSQL checks for overlapping appointments. The [public case study](https://github.com/mahmoudkhairy159/Miad-Case-Study) includes a standalone TypeScript example, a bilingual product tour and executable tests.
+I built a React and Next.js calendar that displays availability in each business’s local time. A Laravel API handles reservations, and PostgreSQL checks for overlapping appointments.
 
-[Compare the English and Arabic screens](https://github.com/mahmoudkhairy159/Miad-Case-Study#the-same-booking-in-two-languages) · [Inspect the database constraint](https://github.com/mahmoudkhairy159/Miad-Case-Study/blob/main/example.sql) · [Run the example](https://github.com/mahmoudkhairy159/Miad-Case-Study#run-the-example)
+[Compare the English and Arabic booking screens](PRODUCT-TOUR.md#miaadna) · [English tour](https://miaadna.com/en/for/personal-calendar) · [العرض بالعربية](https://miaadna.com/ar/for/personal-calendar)
 
 ## Professional projects
 

@@ -16,16 +16,14 @@ A customer buys from two vendors. Each vendor ships independently, but the custo
 
 [Follow the checkout guide](https://github.com/mahmoudkhairy159/CartJoin-Client-Docs/blob/master/content/docs/en/features/checkout.mdx) · [Inspect the Angular retry tests](https://github.com/mahmoudkhairy159/CartJoin-Storefront-Frontend/blob/master/src/app/features/checkout/checkout.store.spec.ts) · [See the Laravel rollback tests](https://github.com/mahmoudkhairy159/CartJoin-Backend/blob/master/Modules/Invoice/Tests/Feature/CheckoutAtomicityTest.php)
 
-## Mi’ad · Same appointment, different language
+## Miaadna
 
-A customer wants a photography session in Cairo. The calendar shows the studio’s local time. Switching from English to Arabic changes the reading direction, date labels and navigation. The booking still refers to the same time.
+A family wants to book a photography session. Miaadna shows the studio’s available times in the Cairo time zone. Customers can choose a photographer or take the first available slot. The Arabic screen reads right to left, including the calendar and the staff choices.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mahmoudkhairy159/Miad-Case-Study/5f5c90ce945a2d2729b5dde57abc2274a41c91f5/assets/booking-en.webp" width="260" alt="Mi’ad in English, showing a photography appointment in Cairo">
+  <img src="assets/miaadna-booking-en.webp" width="260" alt="Miaadna booking page in English with a family session, photographer choices and available times">
   &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/mahmoudkhairy159/Miad-Case-Study/5f5c90ce945a2d2729b5dde57abc2274a41c91f5/assets/booking-ar.webp" width="260" alt="صفحة حجز جلسة تصوير بتوقيت القاهرة">
+  <img src="assets/miaadna-booking-ar.webp" width="260" alt="صفحة الحجز في ميعادنا لاختيار المصوّر ووقت جلسة تصوير عائلية">
 </p>
 
-**What if the booking confirmation never arrives?** The [standalone React example](https://github.com/mahmoudkhairy159/Miad-Case-Study#run-the-example) lets you simulate a lost response, switch languages and retry. The original receipt returns, and the appointment count stays at one. The [PostgreSQL test](https://github.com/mahmoudkhairy159/Miad-Case-Study/blob/main/tests/overlap.test.ts) explores a different problem, when two bookings overlap.
-
-[English tour](https://commitserve.com/en/for/personal-calendar) · [العرض بالعربية](https://commitserve.com/ar/for/personal-calendar) · [Architecture and tests](https://github.com/mahmoudkhairy159/Miad-Case-Study)
+[Try Miaadna](https://miaadna.com/en) · [English tour](https://miaadna.com/en/for/personal-calendar) · [العرض بالعربية](https://miaadna.com/ar/for/personal-calendar)
